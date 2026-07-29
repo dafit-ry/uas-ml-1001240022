@@ -1,0 +1,6 @@
+{
+    "target": "Selling_Price",
+    "train_rows": 4400,
+    "test_rows": 1100,
+    "best_r2": 0.965507584962601
+}
